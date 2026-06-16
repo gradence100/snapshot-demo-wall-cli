@@ -1,0 +1,23 @@
+{
+  "title": "Snapshot Demo Wall CLI",
+  "subtitle": "A five-minute launch asset for open-source maintainers.",
+  "theme": "terminal",
+  "ignoreDirs": ["node_modules", ".git", "dist"],
+  "steps": [
+    {
+      "title": "Install",
+      "command": "npm install",
+      "expected": "Dependencies install without external service credentials."
+    },
+    {
+      "title": "Generate",
+      "command": "npm run demo",
+      "expected": "docs/assets/demo-wall.md, .json, and .svg are written."
+    },
+    {
+      "title": "Publish evidence",
+      "command": "cat docs/assets/demo-wall.md",
+      "expected": "A copyable README table shows every command and expected output."
+    }
+  ]
+}

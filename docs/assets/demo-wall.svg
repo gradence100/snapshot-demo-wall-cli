@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="528" viewBox="0 0 960 528" role="img" aria-label="Snapshot Demo Wall CLI">
+  <rect width="960" height="528" fill="#020617"/>
+  <text x="48" y="58" font-size="34" font-weight="800" fill="#f8fafc">Snapshot Demo Wall CLI</text>
+  <text x="48" y="88" font-size="18" fill="#cbd5e1">A five-minute launch asset for open-source maintainers.</text>
+  <g transform="translate(48 112)">
+    <rect width="864" height="96" rx="18" fill="#111827" stroke="#38bdf8" stroke-width="2"/>
+    <circle cx="42" cy="48" r="24" fill="#38bdf8"/>
+    <text x="42" y="56" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">1</text>
+    <text x="88" y="34" font-size="24" font-weight="700" fill="#f8fafc">Install</text>
+    <text x="88" y="61" font-size="17" fill="#bae6fd">npm install</text>
+    <text x="88" y="84" font-size="16" fill="#d1fae5">Dependencies install without external service credentials.</text>
+  </g>
+  <g transform="translate(48 238)">
+    <rect width="864" height="96" rx="18" fill="#111827" stroke="#38bdf8" stroke-width="2"/>
+    <circle cx="42" cy="48" r="24" fill="#38bdf8"/>
+    <text x="42" y="56" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">2</text>
+    <text x="88" y="34" font-size="24" font-weight="700" fill="#f8fafc">Generate</text>
+    <text x="88" y="61" font-size="17" fill="#bae6fd">npm run demo</text>
+    <text x="88" y="84" font-size="16" fill="#d1fae5">docs/assets/demo-wall.md, .json, and .svg are written.</text>
+  </g>
+  <g transform="translate(48 364)">
+    <rect width="864" height="96" rx="18" fill="#111827" stroke="#38bdf8" stroke-width="2"/>
+    <circle cx="42" cy="48" r="24" fill="#38bdf8"/>
+    <text x="42" y="56" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">3</text>
+    <text x="88" y="34" font-size="24" font-weight="700" fill="#f8fafc">Publish evidence</text>
+    <text x="88" y="61" font-size="17" fill="#bae6fd">cat docs/assets/demo-wall.md</text>
+    <text x="88" y="84" font-size="16" fill="#d1fae5">A copyable README table shows every command and expected output.</text>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+{
+  "name": "snapshot-demo-wall-cli",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "bin": {
+    "snapshot-demo-wall-cli": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "fixtures",
+    "docs",
+    "README.md",
+    "SPEC.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    ".github"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "demo": "node src/index.js --config fixtures/demo-wall.config.json --out-dir docs/assets --format all",
+    "test": "node --test",
+    "pack:smoke": "npm pack --dry-run --json"
+  }
+}
